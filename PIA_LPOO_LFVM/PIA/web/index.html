@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <div>TODO write content</div>
+        <form method="get" action="EnviaDatos">
+            <label for="fname">First name:</label><br>
+            <input type="text" id="fname" name="fname" ><br>
+            <label for="lname">Last name:</label><br>
+            <input type="text" id="lname" name="lname" ><br>
+            <label for="email">Enter your email:</label><br>
+            <input type="email" id="email" name="email"><br>
+            <label for="phone">Enter your phone number:</label><br>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{2}-[0-9]{3}">
+            <input type="submit" value="Submit">
+        </form>
+        
+        <hr>
+
+        <h2>Eliminar contacto</h2>
+        <form method="post" action="DeleteContact">
+            <label>ID a eliminar:</label>
+            <input type="number" name="id">
+            <input type="submit" value="Eliminar">
+        </form>
+        <hr>
+<h2>Consultar Contacto (SELECT)</h2>
+<form method="get" action="SelectContact">
+    <label for="select_id">ID a consultar:</label><br>
+    <input type="number" id="select_id" name="id_consulta" required><br>
+    <input type="submit" value="Consultar">
+</form>
+<hr>
+<h2>Actualizar Contacto (UPDATE)</h2>
+<form method="post" action="UpdateContact">
+    
+    <label for="update_id">ID del contacto a actualizar:</label><br>
+    <input type="number" id="update_id" name="id_actualizar" required><br>
+    
+    <hr>
+    
+    <label for="new_fname">Nuevo Nombre:</label><br>
+    <input type="text" id="new_fname" name="new_fname"><br>
+    
+    <label for="new_lname">Nuevo Apellido:</label><br>
+    <input type="text" id="new_lname" name="new_lname"><br>
+    
+    <label for="new_email">Nuevo Email:</label><br>
+    <input type="email" id="new_email" name="new_email"><br>
+    
+    <label for="new_phone">Nuevo Teléfono:</label><br>
+    <input type="tel" id="new_phone" name="new_phone" pattern="[0-9]{3}-[0-9]{2}-[0-9]{3}"><br>
+    
+    <input type="submit" value="Actualizar Datos">
+</form>
+    </body>
+</html>

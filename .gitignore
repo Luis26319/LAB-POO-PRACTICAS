@@ -1,0 +1,9 @@
+# Ignorar carpetas privadas y compiladas de NetBeans
+*/nbproject/private/
+*/build/
+*/dist/
+*.class
+
+# Ignorar archivos temporales
+*.log
+*.tmp
